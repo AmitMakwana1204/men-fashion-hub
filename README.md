@@ -10,16 +10,3 @@ Project fully responsive che ane modern UI/UX principles follow kare che.
 
 
 ---
-
-✨ Features
-
-🔐 Login & Signup (Frontend UI)
-
-🏠 Home Page — Hero section + categories
-
-👕 Product Listing Page
-
-🛒 Add to Cart Functionality
-
-
-
